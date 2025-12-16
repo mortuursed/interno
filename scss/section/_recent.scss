@@ -1,0 +1,74 @@
+@use"../base/var" as *;
+.recent {
+  padding-bottom: 140px;
+  padding-top: 113px;
+}
+
+.recent_imptitle {
+  color: var(--title--color);
+  text-align: center;
+  font-family: "DM Serif Display";
+  font-size: 47px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 62.4px; /* 132.766% */
+  letter-spacing: 0.22px;
+}
+
+.recent_txt {
+  width: 786px;
+  color: var(--text--color);
+  text-align: center;
+  font-family: Jost;
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 33px; /* 150% */
+  letter-spacing: 0.22px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 71px;
+}
+
+.recent_list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  row-gap: 60px;
+}
+
+
+.recent_title {
+  color: var(--title--color);
+  font-family: "DM Serif Display";
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 37.5px; /* 156.25% */
+  letter-spacing: 0.22px;
+}
+
+.recent_text {
+  color: var(--text--color);
+  font-family: Jost;
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 33px; /* 150% */
+  letter-spacing: 0.22px;
+}
+
+.recent_link {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  width: 70px;
+  height: 70px;
+  background-color: var(--sectionbg--color);
+}
+
+.recent_boxer{
+   margin-top: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
