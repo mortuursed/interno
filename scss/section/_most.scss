@@ -1,17 +1,16 @@
 @use"../base/var" as *;
 .most {
   padding-bottom: 139px;
-}
 
-.most_boxer {
+  &__boxer {
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-.most_title {
+&__title {
   width: 450px;
-  color: var(--title--color);
+  color: $title--color;
   font-family: "DM Serif Display";
   font-size: 50px;
   font-weight: 400;
@@ -20,9 +19,9 @@
   margin-bottom: 42px;
 }
 
-.most_txt {
+&__txt {
   margin-bottom: 40px;
-  color: var(--text--color);
+  color: $text--color;
   width: 531px;
   font-size: 22px;
   font-weight: 400;
@@ -30,13 +29,13 @@
   letter-spacing: 0.22px;
 }
 
-.most_wrap {
+&__wrap {
   display: flex;
   align-items: center;
   gap: 20px;
 }
 
-.most_link {
+&__link {
   width: 93px;
   height: 93px;
   border-radius: 50%;
@@ -46,23 +45,23 @@
   align-items: center;
 }
 
-.most_tel {
-  color: var(--text--color);
+&__tel {
+  color: $text--color;
   font-size: 24px;
   font-weight: 400;
   line-height: 36px; /* 150% */
   letter-spacing: 0.22px;
 }
 
-.most_call {
-  color: var(--text--color);
+&__call {
+  color: $text--color;
   font-size: 22px;
   font-weight: 400;
   line-height: 33px; /* 150% */
   letter-spacing: 0.22px;
 }
 
-.most_button {
+&__button {
   padding: 21px 67px 23px 34px;
   background-color: #292f36;
   color: #fff;
@@ -75,6 +74,8 @@
   margin-top: 50px;
 }
 
-.most_kitchen {
+&__kitch {
   width: 592px;
 }
+}
+

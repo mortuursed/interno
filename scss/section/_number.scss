@@ -2,7 +2,7 @@
 .number{
   padding-bottom: 140px;
   padding-top: 140px;
-  background-color: var(--sectionbg--color);
+  background-color: $sectionbg--color;
 }
 
 .number_list{
@@ -28,13 +28,13 @@
 }
 
 .number_item:not(:last-child){
-  border-right: 1px solid var(--hover--color);
+  border-right: 1px solid $hover--color;
 }
 
 
 .number_title{
   margin-bottom: 10px;
-  color: var(--hover--color);
+  color: $hover--color;
   text-align: center;
 font-family: "DM Serif Display";
 font-size: 85px;
@@ -46,7 +46,7 @@ letter-spacing: 1.7px;
 
 
 .number_txt{
-  color: var(--text--color);
+  color: $text--color;
 text-align: center;
 font-family: Jost;
 font-size: 22px;

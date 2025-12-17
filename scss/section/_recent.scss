@@ -5,7 +5,7 @@
 }
 
 .recent_imptitle {
-  color: var(--title--color);
+  color: $title--color;
   text-align: center;
   font-family: "DM Serif Display";
   font-size: 47px;
@@ -17,7 +17,7 @@
 
 .recent_txt {
   width: 786px;
-  color: var(--text--color);
+  color: $text--color;
   text-align: center;
   font-family: Jost;
   font-size: 22px;
@@ -39,7 +39,7 @@
 
 
 .recent_title {
-  color: var(--title--color);
+  color: $title--color;
   font-family: "DM Serif Display";
   font-size: 24px;
   font-weight: 400;
@@ -48,7 +48,7 @@
 }
 
 .recent_text {
-  color: var(--text--color);
+  color: $text--color;
   font-family: Jost;
   font-size: 22px;
   font-weight: 400;
@@ -63,7 +63,7 @@
   border-radius: 50%;
   width: 70px;
   height: 70px;
-  background-color: var(--sectionbg--color);
+  background-color: $sectionbg--color;
 }
 
 .recent_boxer{

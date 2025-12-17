@@ -2,28 +2,36 @@
 .header {
   padding-bottom: 30px;
   padding-top: 26px;
-}
 
-.header .container {
+  & .container {
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-.header_list {
+  &__list {
   display: flex;
   gap: 40px;
 }
 
-.header_txt {
-  color: var(--text--color);
+  &__txt {
+  color: $text--color;
   font-family: Jost;
   font-size: 19px;
   font-weight: 400;
   line-height: 30px; /* 157.895% */
   letter-spacing: 0.4px;
+
+  &:hover {
+  color: $hover--color;
+}
+}
 }
 
-.header_txt:hover {
-  color: var(--hover--color);
-}
+
+
+
+
+
+
+

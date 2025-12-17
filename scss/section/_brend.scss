@@ -1,39 +1,50 @@
 @use"../base/var" as *;
-.brend_list {
+.brend{
+
+&__list {
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-.brend_img {
-  width: 132px;
-  height: 43px;
-}
-
-.brend_item:nth-child(2) {
-  .brend_img {
+&__item{
+&:nth-child(2) {
+  .brend__img {
     width: 103px;
     height: 103px;
   }
 }
 
-.brend_item:nth-child(3) {
-  .brend_img {
+&:nth-child(3) {
+  .brend__img {
     width: 164px;
     height: 43px;
   }
 }
 
-.brend_item:nth-child(4) {
-  .brend_img {
+&:nth-child(4) {
+  .brend__img {
     width: 145px;
     height: 45px;
   }
 }
 
-.brend_item:nth-child(5) {
-  .brend_img {
+&:nth-child(5) {
+  .brend__img {
     width: 117px;
     height: 48px;
   }
 }
+}
+
+&__img {
+  width: 132px;
+  height: 43px;
+}
+
+
+}
+
+
+
+

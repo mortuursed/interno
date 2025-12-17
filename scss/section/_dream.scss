@@ -6,10 +6,9 @@
   background-size: 1440px 831px;
   padding-top: 188px;
   padding-bottom: 260px;
-}
 
-.dream_title {
-  color: var(--title--color);
+  &__title {
+  color: $title--color;
   font-family: "DM Serif Display";
   font-size: 80px;
   font-weight: 400;
@@ -18,9 +17,9 @@
   width: 595px;
 }
 
-.dream_txt {
+  &__txt {
   width: 577px;
-  color: var(--text--color);
+  color: $text--color;
   font-family: Jost;
   font-size: 22px;
   font-weight: 400;
@@ -30,15 +29,17 @@
   margin-bottom: 35px;
 }
 
-.dream_button {
+  &__button {
   width: 207px;
-  background-color: var(--title--color);
+  background-color: $title--color;
   padding-bottom: 22px;
   padding-top: 22px;
-  color: var(--bg--color);
+  color: $bg--color;
   font-size: 18px;
   font-weight: 400;
   line-height: 27px; /* 150% */
   letter-spacing: 0.72px;
   border-radius: 20px;
 }
+}
+
